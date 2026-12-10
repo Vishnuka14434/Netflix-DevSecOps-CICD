@@ -1,106 +1,291 @@
+<div align="center">
+
 Netflix DevSecOps CI/CD Project
+Building a Secure, Containerized Streaming Application with DevSecOps Practices
 
-<p align="center">
-<img src="./public/assets/DevSecOps.png" alt="Netflix DevSecOps Project Banner" width="100%">
+<p>
+<img src="public/assets/DevSecOps.png" alt="Netflix DevSecOps Project Banner" width="100%">
 </p>
 
-<p align="center">
-<strong>A containerized Netflix-inspired streaming application with a DevSecOps-oriented repository and CI/CD architecture.</strong>
-</p>
+![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github) ![Docker](https://img.shields.io/badge/Docker-Containerization-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![React](https://img.shields.io/badge/React-Frontend-61DAFB?style=for-the-badge&logo=react&logoColor=black) ![Kubernetes](https://img.shields.io/badge/Kubernetes-Orchestration-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white) ![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 
-<p align="center">
-<img src="https://img.shields.io/badge/React-Frontend-blue?logo=react" alt="React">
-<img src="https://img.shields.io/badge/TypeScript-Language-blue?logo=typescript" alt="TypeScript">
-<img src="https://img.shields.io/badge/Docker-Containerization-blue?logo=docker" alt="Docker">
-<img src="https://img.shields.io/badge/Kubernetes-Orchestration-326CE5?logo=kubernetes" alt="Kubernetes">
-<img src="https://img.shields.io/badge/Jenkins-CI%2FCD-D24939?logo=jenkins" alt="Jenkins">
-<img src="https://img.shields.io/badge/Terraform-IaC-844FBA?logo=terraform" alt="Terraform">
-</p>
+A Netflix-inspired streaming application organized around modern DevSecOps, containerization, CI/CD, infrastructure automation, and cloud-native technologies.
 
+</div>
+
+📌 Table of Contents
 Project Overview
-
-Netflix DevSecOps CI/CD is a project built around a Netflix-inspired movie streaming interface using React, TypeScript, and Vite.
-
-The repository is organized to demonstrate how a frontend application can be packaged using Docker and integrated into a broader DevSecOps workflow.
-
-The project repository includes application source code, container configuration, Kubernetes manifests, Jenkins-related resources, Terraform configurations, ArgoCD resources, monitoring configurations, and security-related documentation.
-
-The goal is to establish a structured foundation for exploring modern DevOps and DevSecOps practices, including automation, containerization, infrastructure as code, security validation, and deployment orchestration.
-
+Project Objectives
 Application Screenshots
-Home Page
+System Architecture
+DevSecOps Pipeline
+Technology Stack
+Repository Structure
+Prerequisites
+Local Installation
+Docker Setup
+Application Verification
+Security Considerations
+Project Status
+Future Enhancements
+References
+Acknowledgements
+🚀 Project Overview
 
-!Netflix Home Page
+Netflix DevSecOps CI/CD is a DevSecOps-oriented project built around a Netflix-inspired movie streaming application.
 
-Movie Details
+The frontend application is developed using React and TypeScript, with Vite as the build tool. It integrates with The Movie Database (TMDB) API to retrieve movie information and display a streaming-platform-style interface.
 
-!Movie Details
+The repository is organized to provide a foundation for implementing modern DevOps and DevSecOps practices, including:
 
-Genre Browsing
+Source code management using Git and GitHub.
+Application containerization using Docker.
+Production asset serving using Nginx.
+CI/CD pipeline resources using Jenkins.
+Container orchestration resources using Kubernetes.
+Infrastructure as Code using Terraform.
+GitOps resources using ArgoCD.
+Monitoring resources using Prometheus and Grafana.
+Security-related documentation and configurations.
 
-!Genre Browsing
+The primary objective is to demonstrate how an application can be structured, containerized, and prepared for integration into a secure software delivery workflow.
 
-Movie Browsing Interface
+Project scope: This repository is being prepared as a DevSecOps learning and portfolio project. The application has been successfully built into a Docker image and tested locally. The presence of Jenkins, Kubernetes, Terraform, ArgoCD, monitoring, and security resources does not imply that every integration or production deployment is operational.
+🎯 Project Objectives
 
-!Movie Browsing
+The main objectives of this project are:
 
-Video Player
+Develop and organize a modern React-based streaming application.
+Create a reproducible application build using Node.js and npm.
+Containerize the application using a multi-stage Dockerfile.
+Serve production assets through an unprivileged Nginx container.
+Prepare repository resources for CI/CD automation.
+Organize Kubernetes manifests for container orchestration.
+Explore Infrastructure as Code using Terraform.
+Establish a foundation for GitOps-based deployment using ArgoCD.
+Incorporate security considerations throughout the software delivery lifecycle.
+Document the architecture, technologies, and deployment procedures.
+🖥️ Application Screenshots
 
-!Video Player
+The following screenshots demonstrate the frontend application's interface and major components.
 
-Architecture Overview
+1. Home Page
 
-The following diagram represents the intended DevSecOps workflow and the relationship between the tools organized in this repository.
+<p align="center">
+<img src="public/assets/home-page.png" alt="Netflix application home page" width="100%">
+</p>
 
+<p align="center">
+<em>Main landing page featuring the movie browsing interface.</em>
+</p>
+
+2. Movie Details
+
+<p align="center">
+<img src="public/assets/detail-modal.png" alt="Movie details interface" width="100%">
+</p>
+
+<p align="center">
+<em>Movie details and information modal.</em>
+</p>
+
+3. Genre Browsing
+
+<p align="center">
+<img src="public/assets/grid-genre.png" alt="Movie genre browsing interface" width="100%">
+</p>
+
+<p align="center">
+<em>Browse movies through genre-based categories.</em>
+</p>
+
+4. Video Browsing Interface
+
+<p align="center">
+<img src="public/assets/mini-portal.png" alt="Movie browsing interface" width="100%">
+</p>
+
+<p align="center">
+<em>Interactive movie browsing and preview interface.</em>
+</p>
+
+5. Video Player
+
+<p align="center">
+<img src="public/assets/watch.png" alt="Video player interface" width="100%">
+</p>
+
+<p align="center">
+<em>Video playback interface.</em>
+</p>
+
+🏗️ System Architecture
+
+The following architecture illustrates the intended DevSecOps workflow and how the technologies in this repository can fit together.
+
+<p align="center">
+<img src="public/assets/DevSecOps.png" alt="DevSecOps architecture overview" width="100%">
+</p>
+
+Architecture Workflow
 mermaid
 flowchart TD
-    A[Developer] --> B[GitHub Repository]
+    A[Developer] --> B[Git and GitHub]
     B --> C[Jenkins CI/CD]
-    C --> D[Application Build]
-    D --> E[Security Validation]
-    E --> F[Docker Image]
-    F --> G[Container Registry]
-    G --> H[Kubernetes]
-    H --> I[Application Deployment]
-    J[Terraform] --> H
-    K[ArgoCD] --> H
-    H --> L[Prometheus]
-    L --> M[Grafana]
+
+    C --> D[Source Checkout]
+    D --> E[Dependency Installation]
+    E --> F[Application Build]
+
+    F --> G[Security Validation]
+    G --> H[Docker Image Build]
+
+    H --> I[Container Registry]
+    I --> J[Kubernetes Deployment]
+
+    K[Terraform] -.-> J
+    L[ArgoCD] -.-> J
+
+    J --> M[Application]
+    M --> N[Monitoring]
+
+    N --> O[Prometheus]
+    O --> P[Grafana]
 
 
-Note: This diagram illustrates the intended workflow. Individual integrations and deployment stages should be considered implemented only after they have been configured and validated.
+Architecture explanation:
 
-Technology Stack
+Component	Responsibility
+Git and GitHub	Source code management and version control
+Jenkins	Intended CI/CD orchestration
+Node.js and Vite	Application dependency installation and build
+Security Tools	Intended code, dependency, and image security validation
+Docker	Application containerization
+Container Registry	Storage and distribution of container images
+Kubernetes	Container orchestration
+Terraform	Infrastructure provisioning
+ArgoCD	GitOps-based deployment management
+Prometheus	Metrics collection
+Grafana	Monitoring and visualization
+
+Note: The diagram represents the target workflow. Dashed connections indicate infrastructure and deployment integrations that require separate configuration and validation.
+
+🔄 DevSecOps Pipeline
+
+The repository is organized around the following stages of a DevSecOps workflow.
+
+1. Source Code Management
+Maintain application source code in Git.
+Host the repository on GitHub.
+Track changes through meaningful commits.
+Maintain a structured repository layout.
+2. Continuous Integration
+
+Jenkins is included as the intended CI/CD orchestration platform.
+
+The planned CI process includes:
+
+Source code checkout.
+Dependency installation.
+Application build.
+Build validation.
+Pipeline execution.
+3. Security Integration
+
+Security validation can be incorporated into the pipeline through:
+
+Static Application Security Testing (SAST).
+Software Composition Analysis (SCA).
+Dependency vulnerability scanning.
+Container image vulnerability scanning.
+Infrastructure configuration scanning.
+Secret detection.
+4. Containerization
+
+Docker is used to package the frontend application.
+
+The Dockerfile follows a multi-stage build approach:
+
+Build stage: Node.js Alpine environment.
+Production stage: Unprivileged Nginx Alpine environment.
+Artifact transfer: Copies the generated production assets into the Nginx image.
+5. Container Orchestration
+
+Kubernetes manifests are maintained in the Kubernetes/ directory.
+
+They provide a starting point for configuring application deployments and services.
+
+6. GitOps
+
+ArgoCD resources are organized in the argocd/ directory for exploring GitOps-based deployment management.
+
+7. Monitoring
+
+The monitoring/ directory provides a foundation for monitoring-related configurations using Prometheus and Grafana.
+
+🛠️ Technology Stack
+
+The project uses or is organized around the following technologies.
+
 Category	Technologies
 Frontend	React, TypeScript
 Build Tool	Vite
-UI	Material UI
+UI Framework	Material UI
 State Management	Redux Toolkit
+API Integration	TMDB API
+Package Management	npm
+Version Control	Git, GitHub
 Containerization	Docker
 Web Server	Nginx
 CI/CD	Jenkins
-Orchestration	Kubernetes
-GitOps	ArgoCD
+Container Orchestration	Kubernetes
 Infrastructure as Code	Terraform
+GitOps	ArgoCD
 Monitoring	Prometheus, Grafana
 Security	DevSecOps security tooling
-Version Control	Git, GitHub
-Repository Structure
-text
+Operating Environment	Windows, Linux
+📁 Repository Structure
+
+The repository is organized to separate application code, deployment resources, infrastructure configuration, documentation, and security-related resources.
+
 Netflix-DevSecOps-CICD/
 │
-├── argocd/                 # GitOps configuration
-├── docs/                   # Project documentation
-├── Jenkins/                # Jenkins pipeline resources
-├── Kubernetes/             # Kubernetes manifests
-├── monitoring/             # Monitoring configurations
-├── security/               # Security-related resources
-├── terraform/              # Infrastructure as Code
+├── argocd/
+│   └── GitOps configuration
+│
+├── docs/
+│   └── Project documentation
+│
+├── Jenkins/
+│   └── CI/CD pipeline resources
+│
+├── Kubernetes/
+│   ├── deployment.yml
+│   ├── service.yml
+│   └── node-service.yaml
+│
+├── monitoring/
+│   └── Monitoring configurations
+│
+├── security/
+│   └── Security-related resources
+│
+├── terraform/
+│   └── Infrastructure as Code
 │
 ├── public/
-│   └── assets/             # Application images and screenshots
+│   ├── assets/
+│   │   ├── DevSecOps.png
+│   │   ├── detail-modal.png
+│   │   ├── grid-genre.png
+│   │   ├── home-page.png
+│   │   ├── mini-portal.png
+│   │   ├── netflix-logo.png
+│   │   └── watch.png
+│   │
+│   └── Application public assets
 │
-├── src/                    # React application source code
+├── src/
 │   ├── components/
 │   ├── hooks/
 │   ├── layouts/
@@ -108,6 +293,8 @@ Netflix-DevSecOps-CICD/
 │   ├── providers/
 │   ├── routes/
 │   ├── store/
+│   ├── theme/
+│   ├── types/
 │   └── utils/
 │
 ├── .dockerignore
@@ -121,136 +308,147 @@ Netflix-DevSecOps-CICD/
 ├── pipeline.txt
 ├── README.md
 ├── tsconfig.json
+├── tsconfig.node.json
 └── vite.config.ts
 
-DevSecOps Pipeline Overview
+⚙️ Prerequisites
 
-The repository is structured around the following DevSecOps concepts.
+Install the following tools before setting up the application locally.
 
-1. Source Code Management
-Git for version control.
-GitHub for source code hosting.
-Organized project structure for maintainability.
-2. Continuous Integration
+Tool	Purpose
+Git	Clone and manage the repository
+Node.js 22	JavaScript runtime
+npm	Package management
+Docker Desktop	Build and run containers
+TMDB Account	Obtain API credentials
 
-Jenkins is included as the intended CI/CD orchestration tool.
+You can verify your installations using:
 
-The pipeline can be organized around:
+bash
+git --version
+node --version
+npm --version
+docker --version
 
-Source code checkout.
-Dependency installation.
-Application build.
-Build validation.
-3. Security Integration
+💻 Local Installation
 
-Security validation is an important part of the DevSecOps approach.
+Follow these steps to run the application on your local machine.
 
-Potential integration areas include:
-
-Static application security testing (SAST).
-Dependency vulnerability scanning.
-Container image vulnerability scanning.
-Infrastructure configuration scanning.
-4. Containerization
-
-Docker packages the frontend application into a container image.
-
-The project uses a multi-stage Docker build:
-
-Node.js Alpine for the frontend build.
-Nginx unprivileged image for serving production assets.
-5. Container Orchestration
-
-Kubernetes manifests are provided in the Kubernetes/ directory for application deployment and service configuration.
-
-6. GitOps
-
-ArgoCD resources are organized under argocd/ for documenting and preparing a GitOps-based deployment workflow.
-
-7. Monitoring
-
-The monitoring/ directory provides a foundation for Prometheus and Grafana monitoring configurations.
-
-Installation and Local Setup
-Prerequisites
-
-Install the following:
-
-Git
-Node.js 22 or compatible version
-npm
-Docker Desktop
 Step 1: Clone the Repository
 bash
 git clone https://github.com/Vishnuka14434/Netflix-DevSecOps-CICD.git
 
+
+Navigate into the project directory:
+
+bash
 cd Netflix-DevSecOps-CICD
 
 Step 2: Install Dependencies
+
+Install the dependencies specified in package-lock.json:
+
 bash
 npm ci
 
 Step 3: Configure Environment Variables
 
-Create a local environment file:
+Create a local environment file using the provided example.
 
-PowerShell:
+Windows PowerShell:
 
 powershell
 Copy-Item .env.example .env
 
 
-Configure the TMDB API key and API endpoint using the variable names defined in .env.example.
-
-The application uses:
+Open .env and configure the required TMDB settings:
 
 env
 VITE_APP_TMDB_V3_API_KEY=your_tmdb_api_key
 VITE_APP_API_ENDPOINT_URL=https://api.themoviedb.org/3
 
 
-Obtain your API credentials from The Movie Database (TMDB).
+Replace the placeholder with your TMDB API key.
+
+You can obtain API credentials through:
+
+The Movie Database (TMDB)
 
 Step 4: Start the Development Server
 bash
 npm run dev
 
 
-Open the local URL displayed in your terminal.
+Open the local development URL displayed in your terminal.
 
 Step 5: Build the Application
+
+To generate a production build:
+
 bash
 npm run build
 
 
-The production build is generated in the dist/ directory.
-
-Docker Setup
-
-The application uses a multi-stage Dockerfile and an unprivileged Nginx production image.
-
-Build the Docker Image
-powershell
-docker build `
-  --build-arg VITE_APP_TMDB_V3_API_KEY=your_tmdb_api_key `
-  -t netflix-clone:local .
-
-Run the Container
-powershell
-docker run -d `
-  --name netflix-test `
-  -p 8080:8080 `
-  netflix-clone:local
-
-Verify the Application
-
-Open:
+The generated production files will be available inside:
 
 text
-http://localhost:8080
+dist/
+
+🐳 Docker Setup
+
+The application is packaged using a multi-stage Docker build.
+
+The production image uses an unprivileged Nginx container to serve the generated frontend assets.
+
+Step 1: Build the Docker Image
+
+From the repository root, execute:
+
+powershell
+docker build --no-cache --build-arg VITE_APP_TMDB_V3_API_KEY=your_tmdb_api_key -t netflix-clone:local .
 
 
-Check the health endpoint:
+Replace the placeholder with your TMDB API key.
+
+Step 2: Run the Container
+powershell
+docker run -d --name netflix-test -p 8080:8080 netflix-clone:local
+
+Step 3: Verify the Running Container
+powershell
+docker ps
+
+
+Expected container configuration:
+
+text
+NAME          IMAGE                 PORTS
+netflix-test  netflix-clone:local   8080:8080
+
+Step 4: View Container Logs
+powershell
+docker logs netflix-test
+
+Step 5: Stop and Remove the Container
+powershell
+docker stop netflix-test
+docker rm netflix-test
+
+✅ Application Verification
+
+The Dockerized application has been tested locally.
+
+Application URL
+
+Open the following URL in your browser:
+
+http://localhost:8080/
+
+Health Check
+
+The Nginx configuration provides a health-check endpoint at /healthz.
+
+Execute:
 
 powershell
 Invoke-WebRequest http://localhost:8080/healthz -UseBasicParsing
@@ -259,93 +457,139 @@ Invoke-WebRequest http://localhost:8080/healthz -UseBasicParsing
 Expected response:
 
 text
-StatusCode: 200
-Content: healthy
+StatusCode        : 200
+StatusDescription : OK
+Content           : healthy
 
-Container Management
+HTTP Security Headers
 
-Check running containers:
+The application also returns the following HTTP security headers:
 
-bash
-docker ps
+Header	Purpose
+X-Content-Type-Options	Helps prevent MIME-type sniffing
+X-Frame-Options	Restricts framing to the same origin
+Referrer-Policy	Controls referrer information
+Server Tokens	Disabled to reduce Nginx version disclosure
 
+The application has successfully returned HTTP 200 responses for both the root endpoint and the health-check endpoint during local Docker testing.
 
-View container logs:
+🔐 Security Considerations
 
-bash
-docker logs netflix-test
+Security is an important part of the DevSecOps approach.
 
+The repository includes several foundational security practices.
 
-Stop the container:
+1. Environment Variable Protection
+Keep local .env files out of Git.
+Maintain .env.example for configuration documentation.
+Never commit passwords, private credentials, or cloud access keys.
+Use appropriate secret-management systems for deployment credentials.
+2. Docker Security
+Use a multi-stage Docker build.
+Separate build dependencies from the production runtime.
+Use an unprivileged Nginx image.
+Avoid embedding unnecessary tools in production images.
+Scan container images for known vulnerabilities before deployment.
+3. Application Security
+Review third-party dependencies regularly.
+Use dependency vulnerability scanning.
+Perform static code analysis.
+Validate application configuration.
+Apply appropriate HTTP security headers.
+4. Kubernetes Security
 
-bash
-docker stop netflix-test
+Before deploying to a Kubernetes environment:
 
+Configure appropriate container security contexts.
+Apply least-privilege permissions.
+Avoid running containers as root.
+Use Kubernetes Secrets or an external secret-management solution.
+Define resource requests and limits.
+Review network and service exposure.
+5. Important TMDB API Key Consideration
 
-Remove the container:
+This application uses Vite environment variables prefixed with VITE_.
 
-bash
-docker rm netflix-test
+These variables are included in the client-side application bundle during the build process.
 
-Security Considerations
+Therefore:
 
-Security is an important consideration throughout the project.
+The TMDB API key must not be treated as a private server-side secret.
 
-Use .gitignore to prevent accidental commits of environment files and credentials.
-Never commit private API keys, passwords, certificates, or cloud credentials.
-Use multi-stage Docker builds to separate build dependencies from the production image.
-Use an unprivileged Nginx container.
-Review dependencies for known vulnerabilities.
-Scan container images before deploying them.
-Review Kubernetes security contexts and resource permissions.
-Store sensitive deployment credentials in appropriate secret-management systems.
+Do not store passwords, cloud credentials, privileged tokens, or other confidential information in Vite frontend environment variables.
 
-Important: Vite variables prefixed with VITE_ are included in client-side application assets. The TMDB API key used by this frontend must therefore be treated as publicly accessible. Never put private credentials or privileged secrets in frontend environment variables.
+For sensitive operations, use a secure backend service.
 
-Project Status
+📊 Project Status
 
-This repository currently contains:
+The current repository provides the following foundation:
 
-React frontend application.
-Docker multi-stage build configuration.
-Nginx production server configuration.
-Kubernetes deployment and service manifests.
-Jenkins-related resources.
-Terraform configuration resources.
-ArgoCD resources.
-Monitoring and security directories.
-Project documentation and screenshots.
+Component	Status
+React frontend application	Available
+Repository restructuring	Completed
+README and documentation	Prepared
+Docker multi-stage build	Tested successfully
+Nginx production configuration	Tested locally
+Container health endpoint	Tested successfully
+HTTP security headers	Configured
+Jenkins resources	Present; integration requires validation
+Kubernetes manifests	Present; deployment requires validation
+Terraform resources	Present; provisioning requires validation
+ArgoCD resources	Present; synchronization requires validation
+Monitoring resources	Present; integration requires validation
+Automated security pipeline	Requires implementation and validation
 
-The Docker image has been built successfully and the local container has been tested using HTTP and the /healthz endpoint.
+Current milestone: Repository organization, application containerization, and local Docker verification have been completed.
 
-Additional infrastructure, security integrations, and automated deployment workflows should be validated separately before being described as operational.
+The project is being prepared as a structured DevSecOps portfolio repository. Full cloud deployment and automated pipeline execution are outside the scope of the current milestone.
 
-Future Improvements
-Automated Jenkins CI/CD pipeline.
-Integrated SAST and dependency scanning.
-Automated Docker image security scanning.
-Container registry integration.
-Kubernetes deployment automation.
-ArgoCD GitOps synchronization.
-Prometheus and Grafana monitoring.
-Improved infrastructure security and secrets management.
-References
-React Documentation
-Docker Documentation
-Kubernetes Documentation
-Jenkins Documentation
-Terraform Documentation
-ArgoCD Documentation
-Prometheus Documentation
-Grafana Documentation
-Acknowledgements
+🚀 Future Enhancements
 
-The Netflix-inspired frontend is based on an open-source learning project. Netflix is a trademark of Netflix, Inc. This project is intended for educational and portfolio purposes and is not affiliated with or endorsed by Netflix.
+Potential improvements for subsequent development phases include:
 
-The original project demonstration and learning reference:
+Implement a complete Jenkins CI/CD pipeline.
+Integrate SonarQube for static code analysis.
+Add Trivy for container and filesystem vulnerability scanning.
+Introduce dependency security scanning.
+Configure a container registry.
+Automate Kubernetes deployments.
+Integrate ArgoCD for GitOps synchronization.
+Configure Prometheus and Grafana dashboards.
+Introduce centralized secret management.
+Implement automated security and deployment validation.
+📚 References
 
-YouTube Project Tutorial
+Official documentation and learning resources:
 
-<p align="center">
-**Built for learning and exploring DevSecOps practices.**
-</p>
+Technology	Documentation
+React	React Documentation
+TypeScript	TypeScript Documentation
+Vite	Vite Documentation
+Docker	Docker Documentation
+Nginx	Nginx Documentation
+Jenkins	Jenkins Documentation
+Kubernetes	Kubernetes Documentation
+Terraform	Terraform Documentation
+ArgoCD	ArgoCD Documentation
+Prometheus	Prometheus Documentation
+Grafana	Grafana Documentation
+Trivy	Trivy Documentation
+SonarQube	SonarQube Documentation
+🙏 Acknowledgements
+The original Netflix-inspired frontend application and its open-source learning resources.
+The Movie Database (TMDB) for movie information and API access.
+The open-source communities behind React, Docker, Kubernetes, Jenkins, Terraform, and other technologies used in this project.
+
+Disclaimer: Netflix is a registered trademark of Netflix, Inc. This project is an independent educational and portfolio project. It is not affiliated with, endorsed by, or officially associated with Netflix, Inc.
+
+<div align="center">
+
+⭐ Thank You for Visiting!
+
+Netflix DevSecOps CI/CD Project
+
+Built for learning, practicing, and exploring modern DevSecOps engineering.
+
+![GitHub](https://img.shields.io/badge/View%20Repository-GitHub-181717?style=for-the-badge&logo=github)
+
+</div>
