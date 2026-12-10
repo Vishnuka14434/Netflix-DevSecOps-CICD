@@ -24,3 +24,23 @@
 .vscode/
 .DS_Store
 Thumbs.db
+
+# Additional sensitive files
+.env
+.env.*
+!.env.example
+*.p12
+*.pfx
+*.jks
+*.tfvars
+
+# Dependencies and build output
+node_modules/
+dist/
+
+# Temporary backup files
+*.backup
+*.bak
+
+# Security reports
+npm-audit-report.json
