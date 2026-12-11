@@ -14,6 +14,7 @@ A Netflix-inspired streaming application organized around modern DevSecOps, cont
 </div>
 
 📌 Table of Contents
+
 Project Overview
 Project Objectives
 Application Screenshots
@@ -30,6 +31,7 @@ Project Status
 Future Enhancements
 References
 Acknowledgements
+
 🚀 Project Overview
 
 Netflix DevSecOps CI/CD is a DevSecOps-oriented project built around a Netflix-inspired movie streaming application.
